@@ -1,0 +1,60 @@
+﻿逆频行动  |  ECHO SHIFT
+
+本游戏的校园建筑、地形、材质、纹理与部分 WebGL 渲染代码来自用户提供的 aust-campus-web.zip 中的 AUST.html。本版本复用校园模型，按场景几何数据重新采样了全校的碰撞、雷达与导航数据。原有角色、行人、小游戏、图鉴和背景乐未打包。新增机甲、武器和补给为程序化模型，音效由 Web Audio 生成。学校名称、标志和地图相关素材归各自权利人所有。本游戏为虚构演习，与校方无隶属或背书关系。
+
+原校园项目列出的资料来源
+
+
+- 北门建筑名称另参照校方的[煤炭无人化开采数智技术全国重点实验室](https://cdsys.aust.edu.cn/info/1013/1742.htm)与[深部煤炭安全开采与环境保护全国重点实验室](https://hfgdyjy.aust.edu.cn/info/1935/1752.htm)资料。全景与照片来自不同年份，题字以对应画面为依据。
+
+- 用户提供的 [安徽理工大学 720° 全景](https://www.720yun.com/t/4fvkbqr771m#scene_id=94631880) 分图、航拍视频和照片。包内未附全景、视频及用户照片原件。
+- [学校校园标识](https://www.aust.edu.cn/xxgk/xybs.htm) 用于还原校名和校徽，权利归各自权利人所有。
+- [Esri World Imagery](https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9) 用于人工比对轮廓、草地与影长。影像署名 Esri、Maxar、Earthstar Geographics and contributors。原影像未打包。
+- 基础地图数据 © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright)，按 [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/) 提供。完整工程中的 reference/ways.json 提供本地坐标数据，按同一许可提供。每条记录依次为 OSM way 编号、标记和点列。以东经 117.016°、北纬 32.555° 为局部原点，经纬度差分别乘以 93920 和 110900 换算为近似米数。建模 X 向东、Y 向北、Z 向上。
+
+
+浏览器渲染库  Three.js r160
+The MIT License
+
+Copyright © 2010-2023 three.js authors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.
+
+
+WebSocket 服务  ws
+Copyright (c) 2011 Einar Otto Stangvik <einaros@gmail.com>
+Copyright (c) 2013 Arnout Kazemier and contributors
+Copyright (c) 2016 Luigi Pinca and contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of
+this software and associated documentation files (the "Software"), to deal in
+the Software without restriction, including without limitation the rights to
+use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of
+the Software, and to permit persons to whom the Software is furnished to do so,
+subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS
+FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR
+COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER
+IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN
+CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
